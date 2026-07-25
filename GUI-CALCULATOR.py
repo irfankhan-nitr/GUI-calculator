@@ -28,7 +28,7 @@ def click(value):
 
   except Exception as e:
      entry.delete(0,END)
-     entry.insert(0,"error")
+     entry.insert(0,"error!")
 
 for button in buttons:
     if(rows==5 and col!=3 ):
